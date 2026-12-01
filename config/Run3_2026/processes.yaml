@@ -6,7 +6,7 @@ DY:
     - DYto2L_InclusivePlusBinned
 
 DYto2L_InclusivePlusBinned:
-  processors: *DY_processors
+  processors: *DY_processors_allFlavors
   datasets:
     - DYto2E_M_50_amcatnloFXFX
     - DYto2E_M_50_0J_amcatnloFXFX
